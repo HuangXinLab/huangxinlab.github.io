@@ -14,7 +14,17 @@
     .timeline-date {font-weight:normal;font-size:1em;margin-bottom:2px;color:#333;}
     .timeline-content {margin-left:10px;display:flex;flex-direction:column;align-items:flex-start;}
     .timeline-content p {font-family:"Georgia","Times New Roman",serif;font-weight:400;font-size:1em;line-height:1.6;text-align:left;color:#555;margin:0 0 10px 0;max-width:1200px;}
-    .timeline-content img {width:300px;max-width:100%;height:auto;border-radius:6px;display:block;margin:0;}
+
+    .timeline-content img {
+  width: auto;
+  height: auto;
+  max-width: min(100%, 400px);
+  max-height: 400px;
+  object-fit: contain;
+  border-radius: 6px;
+  display: block;
+  margin: 0 0 10px;
+}
   </style>
 </head>
 <body>
@@ -34,14 +44,47 @@
   <main>
     <h1 class="lab-title">Lab Activities</h1>
     <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-date">December 2026</div>
+        <div class="timeline-content">
+          <p>Dr. Huang delivered lectures for the course Introduction to Oncology and Practice at Shanghai Jiao Tong University School of Medicine.</p>
+          <img src="images/202612_huang_上海交医本部讲课.jpg" alt="Teaching at Shanghai Jiao Tong University School of Medicine">
+        </div>
+      </div>
 
       <div class="timeline-item">
-        <div class="timeline-date">July 2026</div>
+        <div class="timeline-date">December 2026</div>
+        <div class="timeline-content">
+          <p>Dr. Huang delivered lectures for the course Introduction to Oncology and Practice at the Hainan International Medical Center, Shanghai Jiao Tong University School of Medicine, in the Boao Lecheng Pilot Zone.</p>
+    <img src="images/202612_huang_博鳌医疗先行区交医海南国际医学中心讲课.jpg" alt="Teaching at Hainan International Medical Center">
+    <img src="images/202612_huang_博鳌医疗先行区交医海南国际医学中心讲课2.jpg" alt="Teaching at Hainan International Medical Center">
+  </div>
+</div>
+
+<div class="timeline-item">
+  <div class="timeline-date">November 2026</div>
+  <div class="timeline-content">
+    <p>Dr. Zhu delivered a seminar entitled “SWI/SNF Complexes, Stem Cell Identity and Pediatric Cancer” at Shanghai Children's Medical Center.</p>
+    <img src="images/202611_zhu_report.jpg" alt="Dr. Zhu's seminar at Shanghai Children's Medical Center">
+  </div>
+</div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">November 2026</div>
         <div class="timeline-content">
           <p>Celebrating Hanjing and Weixin's Birthdays! 🎂🎉</p>
           <img src="images/2026韩静炜鑫生日_AI.png" alt="Lab celebration">
         </div>
       </div>
+
+
+      <div class="timeline-item">
+  <div class="timeline-date">October 2026</div>
+  <div class="timeline-content">
+    <p>Dr. Huang presented her research at the Institute of Hematology in Tianjin and joined the pediatric hematology meeting and scientific exchange with St. Jude.</p>
+    <img src="images/202610_huang_天津血研所报告，参加儿童血液学组会议暨stjude血液学交流.jpg" alt="Pediatric hematology meeting and academic exchange with St. Jude">
+  </div>
+</div>
 
       <div class="timeline-item">
         <div class="timeline-date">July 2026</div>
@@ -58,6 +101,16 @@
           <img src="images/2026教师节.png" alt="2026教师节">
         </div>
       </div>
+
+      <div class="timeline-item">
+  <div class="timeline-date">August 2026</div>
+  <div class="timeline-content">
+    <p>Dr. Zhu attended the inaugural meeting of the St. Jude China Alumni Association.</p>
+    <img src="images/20260815_zhu_stjude中国校友会成立大会.jpg" alt="St. Jude China Alumni Association inaugural meeting">
+    <img src="images/20260815_zhu_stjude中国校友会成立大会2.jpg" alt="St. Jude China Alumni Association gathering">
+  </div>
+</div>
+
       <div class="timeline-item">
         <div class="timeline-date">July 2026</div>
         <div class="timeline-content">
